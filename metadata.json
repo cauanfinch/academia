@@ -1,0 +1,8 @@
+{
+  "name": "Copy of VibeFit - Saúde & Academia Híbrida",
+  "description": "Aplicativo de saúde digital e fitness híbrido com identificação de equipamentos por IA, treinos personalizados e dashboard de metas.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
